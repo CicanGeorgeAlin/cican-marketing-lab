@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-09",
-  "purpose": "Internal source-of-truth inventory for CICAN Marketing Lab integrations. Statuses are based on repository documentation and must be rechecked before public claims.",
+  "purpose": "Focused source-of-truth inventory for the three projects featured in CICAN Marketing Lab. Other CICAN projects remain independent and are not promoted in this publication.",
   "projects": [
     {
       "id": "sitepilot",
@@ -60,113 +60,11 @@
         "No fabricated client results or testimonials.",
         "Verify endpoint before claiming live AI redesign."
       ]
-    },
-    {
-      "id": "video-generator",
-      "name": "CICAN Video Generator",
-      "repository": "https://github.com/CicanGeorgeAlin/cican-video",
-      "role": "Video creation frontend",
-      "category": "content-tool",
-      "status": "frontend present; generation backend not connected",
-      "integration": "Potential future video workflow; not a current generation service.",
-      "marketingTopics": [
-        "video marketing",
-        "content creation",
-        "AI video"
-      ],
-      "constraints": [
-        "Never claim a video was generated until a real backend produces it."
-      ]
-    },
-    {
-      "id": "books",
-      "name": "CICAN Books",
-      "repository": "https://github.com/CicanGeorgeAlin/cican-books",
-      "role": "Interactive reading and publishing",
-      "category": "publishing",
-      "status": "existing reader and book infrastructure",
-      "integration": "Use as a case study in digital publishing and content experiences.",
-      "marketingTopics": [
-        "digital publishing",
-        "content products",
-        "reader experience"
-      ],
-      "constraints": [
-        "Keep independent project identity and content provenance."
-      ]
-    },
-    {
-      "id": "video-to-text",
-      "name": "Video to Text",
-      "repository": "https://github.com/CicanGeorgeAlin/video-to-text",
-      "role": "Video transcription",
-      "category": "content-tool",
-      "status": "repository exists; feature verification pending",
-      "integration": "Potential content repurposing workflow after functional test.",
-      "marketingTopics": [
-        "content repurposing",
-        "transcription",
-        "video workflows"
-      ],
-      "constraints": [
-        "Do not promise accuracy or production readiness before testing."
-      ]
-    },
-    {
-      "id": "growth",
-      "name": "CICAN Growth",
-      "repository": "https://github.com/CicanGeorgeAlin/cican-redbubble-growth",
-      "role": "Creator workflow for artwork and listings",
-      "category": "creator-tool",
-      "status": "free website-first product; no live marketplace analytics",
-      "integration": "Use as an example of creator-focused workflow design.",
-      "marketingTopics": [
-        "creator economy",
-        "product listings",
-        "digital products"
-      ],
-      "constraints": [
-        "No invented marketplace demand or sales data."
-      ]
-    },
-    {
-      "id": "art-of-business",
-      "name": "CICAN Art of Business",
-      "repository": "https://github.com/CicanGeorgeAlin/cican-art-of-business",
-      "role": "Photography-led business storytelling",
-      "category": "service",
-      "status": "independent website and concept",
-      "integration": "Use only approved, accurately described case examples.",
-      "marketingTopics": [
-        "visual storytelling",
-        "brand experience",
-        "creative business"
-      ],
-      "constraints": [
-        "Do not imply client relationships without permission."
-      ]
-    },
-    {
-      "id": "ecoloop",
-      "name": "CICAN EcoLoop",
-      "repository": "https://github.com/CicanGeorgeAlin/cican-ecoloop",
-      "role": "Journey tracking and recycling discovery",
-      "category": "research-project",
-      "status": "independent project; partial directory dataset",
-      "integration": "Possible case study in data transparency and map-based UX.",
-      "marketingTopics": [
-        "data transparency",
-        "local discovery",
-        "map UX"
-      ],
-      "constraints": [
-        "Clearly label partial and unverified location data."
-      ]
     }
   ],
   "integrationRules": [
-    "Keep each repository independent unless a shared component has a clear technical reason to move.",
-    "Link to original repositories rather than copying entire applications.",
+    "Only SitePilot, Business Engine and WebStudio are featured in the public CICAN Marketing Lab toolkit.",
+    "Keep each repository independent; link to original repositories rather than copying entire applications.",
     "Distinguish prototypes, configured services and production-ready tools.",
     "Do not introduce paid dependencies without explicit approval.",
     "Recheck repository documentation and live behaviour before making public capability claims."
