@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0.0",
+  "updated": "2026-12-09",
+  "purpose": "Operational inventory of affiliate candidates and publishing checks. This file is public because the repository is public; never store account passwords, private dashboard exports, tax details or payment information here.",
+  "programmes": [
+    {
+      "id": "systeme-io",
+      "partner": "Systeme.io",
+      "category": "All-in-one marketing platform",
+      "officialWebsite": "https://systeme.io/",
+      "trackedAffiliateUrl": "https://systeme.io/?sa=sa0288528906d53903bddd889727846dd1e01f49d6",
+      "status": "tracking-link-provided; programme terms not independently verified",
+      "publisherRelationship": "User supplied the tracking identifier. Do not infer approval status, commission rate, cookie duration, payout threshold or lifetime attribution.",
+      "contentFit": [
+        "email marketing",
+        "landing pages",
+        "sales funnels",
+        "marketing automation",
+        "small business software"
+      ],
+      "verificationRequired": [
+        "Confirm account approval and active status in the affiliate dashboard.",
+        "Verify current commission structure and attribution rules in the dashboard.",
+        "Verify cookie duration, payout threshold, payment methods and country restrictions.",
+        "Check current product features, pricing, free-plan limits and terms on official pages before publishing.",
+        "Test that the tracked link resolves correctly without claiming a conversion."
+      ],
+      "disclosure": "Clearly disclose affiliate relationships near links and on the affiliate disclosure page. A commission may be earned if a reader purchases through the link, at no additional cost to the reader where that is confirmed by the programme terms.",
+      "reviewPolicy": "Do not describe this product as personally tested unless hands-on testing has actually been completed and documented."
+    }
+  ],
+  "publishingRules": [
+    "Never invent commission rates, approval status, conversion data or product capabilities.",
+    "Check current official programme terms before publishing or updating commercial claims.",
+    "Keep affiliate recommendations useful even when a reader does not purchase.",
+    "Label commercial links clearly and provide a site-wide affiliate disclosure.",
+    "Do not put passwords, API keys, private account data or payment details in this public repository."
+  ]
+}
