@@ -31,3 +31,11 @@ Descriptive titles and descriptions, canonical URLs, XML sitemap, robots.txt, st
 
 ## Affiliate programme
 The site may use affiliate links. Commercial relationships must be clearly disclosed. Programme terms and commission rates must be checked in the publisher dashboard and must not be assumed from old marketing material.
+
+
+## CICAN project and tool directory
+- Public directory: https://cicangeorgealin.github.io/cican-marketing-lab/assets.html
+- Structured inventory: `data/asset-inventory.json`
+- The inventory records project purpose, repository, status, potential marketing topics, integration opportunities and constraints.
+- Repository links are references to independent projects, not claims that their services are connected or production-ready.
+- Recheck each repository and live behaviour before changing any public capability statement.
