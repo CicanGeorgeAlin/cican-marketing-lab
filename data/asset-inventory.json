@@ -9,8 +9,8 @@
       "repository": "https://github.com/CicanGeorgeAlin/cican-tools",
       "role": "Website performance and SEO diagnostics",
       "category": "tool",
-      "status": "frontend-ready; backend configuration required",
-      "integration": "First candidate for a free companion tool. Cloudflare Worker requires PAGESPEED_API_KEY and deployment verification.",
+      "status": "prototype; not publicly deployed",
+      "integration": "First candidate for a free companion tool, but not yet available to visitors. Cloudflare Workers deployment, PAGESPEED_API_KEY, abuse protection and live verification are still required.",
       "marketingTopics": [
         "technical SEO",
         "Core Web Vitals",
@@ -18,7 +18,8 @@
         "website audits"
       ],
       "constraints": [
-        "Do not promise live audits until Worker and API key are configured and tested.",
+        "Do not describe SitePilot as a live audit service until the Cloudflare Worker and static assets are deployed together and a real audit is tested.",
+        "Configure rate limiting or equivalent abuse protection before public promotion because the endpoint consumes an external API quota.",
         "Scores are diagnostic lab measurements, not ranking guarantees."
       ]
     },
