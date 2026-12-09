@@ -9,8 +9,8 @@
       "repository": "https://github.com/CicanGeorgeAlin/cican-tools",
       "role": "Website performance and SEO diagnostics",
       "category": "tool",
-      "status": "prototype; not publicly deployed",
-      "integration": "First candidate for a free companion tool. Cloudflare Workers deployment and live verification are still required. PageSpeed API key is optional for initial low-volume use; the Worker includes an approximate per-IP rate limiter in source configuration.",
+      "status": "deployed; public homepage confirmed live; end-to-end audit verification pending",
+      "integration": "Public SitePilot homepage is deployed on Cloudflare Workers and has been opened successfully on mobile. Deployment log confirms Wrangler 4.172.1, ./public static assets, ASSETS binding and SITEPILOT_LIMITER (5 requests/60s). A successful Google PageSpeed audit and live rate-limit behaviour have not yet been independently verified. PageSpeed API key is optional for initial low-volume use.",
       "marketingTopics": [
         "technical SEO",
         "Core Web Vitals",
@@ -18,8 +18,8 @@
         "website audits"
       ],
       "constraints": [
-        "Do not describe SitePilot as a live audit service until the Cloudflare Worker and public assets are deployed together and a real audit is tested.",
-        "Cloudflare rate limiting is configured in Wrangler source but is not active until deployment; its per-location limits are approximate.",
+        "Do not describe the audit engine as fully verified until a real public URL returns the expected Lighthouse categories and metrics.",
+        "Cloudflare rate limiting is deployed as an approximate per-IP, per-location limit, not a strict global quota; verify its live behaviour before making stronger claims.",
         "Google recommends a PageSpeed API key for frequent automated queries; low-volume initial requests can be made without one.",
         "Scores are diagnostic lab measurements, not ranking guarantees."
       ]
