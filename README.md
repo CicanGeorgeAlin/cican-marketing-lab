@@ -39,3 +39,6 @@ The site may use affiliate links. Commercial relationships must be clearly discl
 - The inventory records project purpose, repository, status, potential marketing topics, integration opportunities and constraints.
 - Repository links are references to independent projects, not claims that their services are connected or production-ready.
 - Recheck each repository and live behaviour before changing any public capability statement.
+
+- Affiliate programme inventory: `data/affiliate-inventory.json`.
+- The inventory records supplied tracking links and verification requirements. Programme approval, commissions, cookie duration and payout terms remain unverified until checked in the affiliate dashboard.
