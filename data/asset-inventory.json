@@ -9,8 +9,8 @@
       "repository": "https://github.com/CicanGeorgeAlin/cican-tools",
       "role": "Website performance and SEO diagnostics",
       "category": "tool",
-      "status": "deployed; public homepage confirmed live; Google PageSpeed daily quota exhausted; project-specific API key required before successful audit verification",
-      "integration": "Public SitePilot homepage is deployed on Cloudflare Workers and has been opened successfully on mobile. A real audit request reached Google PageSpeed Insights, but Google rejected it because the shared unauthenticated daily query quota was exhausted. Configure a project-specific PageSpeed API key as the Cloudflare Worker secret PAGESPEED_API_KEY, then retest the audit. Deployment includes Wrangler 4.172.1, ./public static assets, ASSETS binding and SITEPILOT_LIMITER (5 requests/60s).",
+      "status": "deployed; public homepage confirmed live; switched to free external Google PageSpeed Insights report flow; final click-through test pending",
+      "integration": "SitePilot's public homepage is deployed on Cloudflare Workers and confirmed loading on mobile. To avoid Google Cloud API keys, quota setup and billing configuration, the form validates a public URL and redirects visitors to Google's public PageSpeed Insights website. The external report flow requires a final live click-through test. No Google API key or billing account is needed for this visitor flow.",
       "marketingTopics": [
         "technical SEO",
         "Core Web Vitals",
@@ -18,9 +18,9 @@
         "website audits"
       ],
       "constraints": [
-        "Do not describe the audit engine as fully verified until a real public URL returns the expected Lighthouse categories and metrics.",
-        "Google PageSpeed's shared unauthenticated daily query quota was exhausted during the first live test; a project-specific API key and quota review are now required before retesting.",
-        "Cloudflare rate limiting is an approximate per-IP, per-location limit, not a strict global quota; verify its live behaviour before making stronger claims.",
+        "Do not describe the SitePilot form-to-PageSpeed handoff as verified until a real click-through test succeeds.",
+        "SitePilot does not itself fetch, store or display PageSpeed API results in the current free workflow; Google's PageSpeed website generates and displays the report.",
+        "Google controls availability and any usage policies of its public PageSpeed website.",
         "Scores are diagnostic lab measurements, not ranking guarantees."
       ]
     },
