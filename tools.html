@@ -40,7 +40,7 @@
         <span class="topic-icon">◉</span>
         <h3>CICAN SitePilot</h3>
         <p>Website diagnostics covering performance, accessibility, best practices and Lighthouse SEO signals, designed to turn technical results into understandable next steps.</p>
-        <p><strong>Status:</strong> Live website deployed on Cloudflare Workers and confirmed loading on mobile. A real audit request reached Google PageSpeed Insights, but Google rejected it because the shared unauthenticated daily query quota was exhausted. A project-specific PageSpeed API key must now be configured as the Cloudflare Worker secret <code>PAGESPEED_API_KEY</code>; then the audit must be retested. The Worker includes an approximate per-IP limit of 5 requests per 60 seconds. End-to-end audit results and live abuse-control behaviour are not yet verified.</p>
+        <p><strong>Status:</strong> Live website confirmed loading on mobile. To keep the tool free and avoid Google Cloud API keys or billing setup, the SitePilot form now sends visitors to Google's public PageSpeed Insights website for the actual report. The external report flow still needs a final live click-through test. No paid services are required for this workflow.</p>
         <a class="card-link" href="https://cican-tools.george-cican.workers.dev" target="_blank" rel="noopener">Open SitePilot ↗</a>
         <a class="card-link" href="https://github.com/CicanGeorgeAlin/cican-tools">Explore SitePilot source ↗</a>
       </article>
@@ -64,7 +64,7 @@
   </section>
   <section class="newsletter section-wrap">
     <div><div class="section-kicker">02 / OUR STANDARD</div><h2>Useful tools.<br>Honest capabilities.</h2><p>We prioritise reliability over a long list of features. Each tool will be tested and its limitations explained before it is promoted as ready to use.</p></div>
-    <div class="newsletter-side"><span class="newsletter-symbol">✳</span><p>One useful improvement at a time.</p><span class="coming-soon">SITEPILOT IS LIVE · GOOGLE API QUOTA CONFIGURATION REQUIRED</span></div>
+    <div class="newsletter-side"><span class="newsletter-symbol">✳</span><p>One useful improvement at a time.</p><span class="coming-soon">SITEPILOT IS LIVE · FREE PAGE SPEED REPORT FLOW</span></div>
   </section>
 </main>
 <footer class="site-footer"><a class="brand" href="./"><span class="brand-mark">C</span><span>CICAN <em>MARKETING LAB</em></span></a><div class="footer-links"><a href="about.html">About</a><a href="tools.html">Tools</a><a href="affiliate-disclosure.html">Affiliate disclosure</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></div><p>Independent marketing education. Built to help people make better decisions.</p><small>© 2026 CICAN Marketing Lab. All rights reserved.</small></footer>
