@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "purpose": "Focused source-of-truth inventory for the three projects featured in CICAN Marketing Lab. Other CICAN projects remain independent and are not promoted in this publication.",
   "projects": [
     {
@@ -9,8 +9,8 @@
       "repository": "https://github.com/CicanGeorgeAlin/cican-tools",
       "role": "Website performance and SEO diagnostics",
       "category": "tool",
-      "status": "deployed; public homepage confirmed live; end-to-end audit verification pending",
-      "integration": "Public SitePilot homepage is deployed on Cloudflare Workers and has been opened successfully on mobile. Deployment log confirms Wrangler 4.172.1, ./public static assets, ASSETS binding and SITEPILOT_LIMITER (5 requests/60s). A successful Google PageSpeed audit and live rate-limit behaviour have not yet been independently verified. PageSpeed API key is optional for initial low-volume use.",
+      "status": "deployed; public homepage confirmed live; Google PageSpeed daily quota exhausted; project-specific API key required before successful audit verification",
+      "integration": "Public SitePilot homepage is deployed on Cloudflare Workers and has been opened successfully on mobile. A real audit request reached Google PageSpeed Insights, but Google rejected it because the shared unauthenticated daily query quota was exhausted. Configure a project-specific PageSpeed API key as the Cloudflare Worker secret PAGESPEED_API_KEY, then retest the audit. Deployment includes Wrangler 4.172.1, ./public static assets, ASSETS binding and SITEPILOT_LIMITER (5 requests/60s).",
       "marketingTopics": [
         "technical SEO",
         "Core Web Vitals",
@@ -19,8 +19,8 @@
       ],
       "constraints": [
         "Do not describe the audit engine as fully verified until a real public URL returns the expected Lighthouse categories and metrics.",
-        "Cloudflare rate limiting is deployed as an approximate per-IP, per-location limit, not a strict global quota; verify its live behaviour before making stronger claims.",
-        "Google recommends a PageSpeed API key for frequent automated queries; low-volume initial requests can be made without one.",
+        "Google PageSpeed's shared unauthenticated daily query quota was exhausted during the first live test; a project-specific API key and quota review are now required before retesting.",
+        "Cloudflare rate limiting is an approximate per-IP, per-location limit, not a strict global quota; verify its live behaviour before making stronger claims.",
         "Scores are diagnostic lab measurements, not ranking guarantees."
       ]
     },
